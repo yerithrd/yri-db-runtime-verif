@@ -3323,7 +3323,7 @@
       </attribute>
       <column>
        <property name="text">
-        <string>6) evaluated guarded condition expression</string>
+        <string>5) evaluated guarded condition expression</string>
        </property>
        <property name="font">
         <font>
@@ -3882,7 +3882,7 @@
       </attribute>
       <column>
        <property name="text">
-        <string>7) previous state</string>
+        <string>6) previous state</string>
        </property>
        <property name="font">
         <font>
